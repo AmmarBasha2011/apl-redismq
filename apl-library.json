@@ -1,20 +1,20 @@
 {
-  "name": "redismq",
-  "package": "redismq",
-  "version": "1.0.0",
-  "title": "مكتبة redismq للغة APL",
-  "description": "مكتبة redismq للغة APL. كلمات عربية للغة APL تلف حزمة redismq.",
-  "entry": "redismq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "redismq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "redismq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-redismq"
+ "name": "redismq",
+ "package": "redismq",
+ "version": "1.0.0",
+ "title": "مكتبة redismq للغة APL",
+ "description": "طوابير رسائل على Redis Streams بأسماء عربية: المنتج والمستهلك.",
+ "entry": "redismq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "redismq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "redismq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-redismq"
 }
